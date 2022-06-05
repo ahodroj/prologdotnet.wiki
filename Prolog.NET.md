@@ -7,7 +7,8 @@ The Prolog.NET system consists of a Prolog compiler and a runtime environment. T
 # Code Examples
 
 ## Fibonacci Series & Factorial implementation in first-order logic (Prolog)
-{% gist 1177359 %}
+
+    {% gist 1177359 %}
 
 
 
